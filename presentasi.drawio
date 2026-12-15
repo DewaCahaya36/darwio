@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="gzFaDYZMZyC28Dx8wuXL">
+    <mxGraphModel dx="1849" dy="2325" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-1" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-3" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-42" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="vmudhSkSLXxGbdEl2PoN-24" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="-380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Keterampilan&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="320" x="680" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-5" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Beranda&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="213" x="733.5" y="-544" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-7" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;h4 dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Keterampilan teknis&lt;/font&gt;&lt;/b&gt;&lt;/h4&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;C/C++ (menengah)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Python (dasar)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Html dan java script&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Arduino dan ESP32 (menengah)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Jaringan komputer, termasuk konfigurasi dasar router dan subnetting (menengah)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Linux, penggunaan dasar command line (menengah)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Rangkaian elektronika digital (menengah)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="400" x="640" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-9" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Kontak&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="1820" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-11" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=left;" value="&lt;h4 dir=&quot;ltr&quot; style=&quot;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Ringkasan profesional&lt;/font&gt;&lt;/b&gt;&lt;/h4&gt;&lt;blockquote dir=&quot;ltr&quot;&gt;&lt;p dir=&quot;ltr&quot; style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Saya Dewa Gede Adi Cahaya Pramana, mahasiswa jurusan Sistem Komputer di ITB STIKOM Bali, saat ini semester 5. Saya tertarik pada Robotika dan Internet of Things (IoT), terutama sistem monitoring dan otomasi berbasis mikrokontroler. Selama kuliah, saya mempelajari pemrograman, jaringan komputer, sistem operasi, dan rangkaian digital. Saya terbiasa bekerja dalam tim dan terus mengembangkan kemampuan agar siap masuk ke dunia kerja di bidang teknologi.&lt;/font&gt;&lt;/p&gt;&lt;/blockquote&gt;" vertex="1">
+          <mxGeometry height="300" width="250" x="205" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-13" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Tentang Saya&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="260" x="200" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b style=&quot;&quot;&gt;Keterampilan non-teknis&lt;br&gt;&lt;/b&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Kerjasama Tim:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; Mampu berinteraksi dan berkontribusi secara positif dalam kerja kelompok.&lt;br&gt;&lt;/span&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Analisis &amp;amp; Solusi:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt; Cekatan dalam mengidentifikasi masalah serta mencari solusi dengan pendekatan yang sistematis.&lt;br&gt;&lt;/span&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Dokumentasi &amp;amp; Penulisan:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt; Mampu menulis dan merancang dokumen teknis serta proposal secara terstruktur.&lt;br&gt;&lt;/span&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Pengelolaan Waktu:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt; Baik dalam manajemen waktu untuk menyelesaikan berbagai tugas sekaligus.&lt;br&gt;&lt;/span&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Adaptabilitas:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt; Antusias dan mandiri dalam mengeksplorasi serta mempelajari teknologi atau keterampilan baru.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;/p&gt;&lt;/li&gt;" vertex="1">
+          <mxGeometry height="230" width="390" x="645" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-16" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;h4 dir=&quot;ltr&quot;&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Riwayat pendidikan&lt;/font&gt;&lt;/b&gt;&lt;/h4&gt;&lt;ul dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;ITB STIKOM Bali, S1 Sistem Komputer (2024 – sekarang)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;SMK NEGERI 1 GIANYAR, Rekayasa Perangkat Lunak (2021 – 2024)&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="205" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-18" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;b&gt;Email:&lt;/b&gt;&amp;nbsp;dewacahyo04@gmail.com" vertex="1">
+          <mxGeometry height="60" width="310" x="1725" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=light-dark(#FFFFFF,#000000);strokeColor=#006EAF;" value="&lt;a href=&quot;https://github.com/DewaCahaya36&quot;&gt;GitHub: github.com/DewaCahaya36&lt;/a&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="1725" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-21" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value=" &lt;i&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;a href=&quot;https://canva.link/g94oo6yoh0z28vp&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Unduh CV&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-34" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="vmudhSkSLXxGbdEl2PoN-27" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1366.5" y="-290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-38" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-40" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" target="vmudhSkSLXxGbdEl2PoN-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-44" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vmudhSkSLXxGbdEl2PoN-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1686" y="-380.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-47" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Karya&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="213" x="1286.5" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-35" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="1. (PB) Smart Home HVAC State Classifier Berbasis ESP32 &amp;amp; TinyML" vertex="1">
+          <mxGeometry height="50" width="160" x="1120" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;&lt;a href=&quot;https://drive.google.com/file/d/1ihpuI7ydqqOWfqlAJyHh6_45nnT1qVHe/view?usp=drive_link&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Dokumentasi&amp;nbsp;&lt;/font&gt;Smart Home HVAC State Classifier Berbasis ESP32 &amp;amp; TinyML&lt;/a&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1120" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-37" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&amp;nbsp; (PB)Automated Smart Garden &amp;amp; Monitoring Berbasis ESP32" vertex="1">
+          <mxGeometry height="50" width="160" x="1313" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#3333FF);" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;&lt;a href=&quot;https://drive.google.com/file/d/1N8Hz0BxIq2InQ4zZP2me6YcmkHc1aLnJ/view?usp=drive_link&quot;&gt;Dokumentasi Project&lt;/a&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="1540" y="-185" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-36" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;fontColor=light-dark(#000000,#0000FF);" value="&amp;nbsp; &lt;a href=&quot;https://drive.google.com/file/d/1ivGL-6YEPtQGUaNSH2UjAzJsfGCENLp6/view?usp=sharing&quot;&gt;Dokumentasi Automated Smart Garden &amp;amp; Monitoring Berbasis ESP32&lt;/a&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1333" y="-185" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-48" edge="1" parent="1" source="vmudhSkSLXxGbdEl2PoN-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vmudhSkSLXxGbdEl2PoN-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vmudhSkSLXxGbdEl2PoN-39" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="&lt;p class=&quot;MsoNormal&quot; style=&quot;mso-margin-top-alt:auto;mso-margin-bottom-alt:auto; text-align:justify;line-height:normal;mso-outline-level:2&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;, serif; line-height: 0%;&quot;&gt;&lt;font style=&quot;&quot;&gt;WEBSITE BALI EXPLORE TOURISM –PARIWISATA BALI&lt;/font&gt;&lt;b&gt;&lt;span style=&quot;font-size: 12pt; font-size: 12pt;&quot;&gt;&lt;/span&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1530" y="-310" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
